@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Topologías de Red e Infraestructura Crítica — INTEC" width="100%" />
+</p>
+
 # Network Labs & Topologies
 
 Colección de topologías de red, diseños de infraestructura crítica y laboratorios prácticos realizados durante la **Ingeniería en Ciberseguridad (INTEC)**.
