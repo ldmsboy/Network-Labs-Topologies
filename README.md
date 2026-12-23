@@ -1,33 +1,23 @@
-# ðŸŒ Network Labs & Critical Infrastructure Topologies
+# Network Labs & Topologies
 
-<div align="center">
+Colección de topologías de red, diseños de infraestructura crítica y laboratorios prácticos realizados durante la **Ingeniería en Ciberseguridad (INTEC)**.
 
-![Cisco](https://img.shields.io/badge/Cisco-Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco)
-![Networking](https://img.shields.io/badge/Domain-Networking_%26_VLANs-blue?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge)
+## Contenido
 
-DiseÃ±o y simulaciÃ³n de topologÃ­as de red de alta disponibilidad para infraestructuras crÃ­ticas hospitalarias y entornos corporativos.
+### 1. `hospital-moscoso-puello-infraestructura/`
+Diseño y modelado de infraestructura crítica para el sector salud (Hospital Moscoso Puello):
+- **`Infraestructura SECTOR SALUD MOCOSO PUELLO.pkt`** y **`(Version2).pkt`** — Topologías de red segmentadas en Cisco Packet Tracer.
+- **`Conexiones en torno al inventario.pkt`** — Esquema de conectividad de dispositivos e inventario.
+- **`Esquema de red.pkt`** — Diagrama base de interconexión y direccionamiento.
+- **`Infraestructura crítica Hospital.docx`** — Documentación técnica de diseño, requerimientos y mitigación.
+- Diagramas de referencia (`Moscoso-Puello.jpeg`, `242743.jpeg`, `asdas.png`).
 
-<br>
-<a href="https://www.linkedin.com/in/ldmsboy"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://peerlist.io/ldmsboy"><img src="https://img.shields.io/badge/Peerlist-00CA51?style=for-the-badge&logo=peerlist&logoColor=white" alt="Peerlist"></a>
-<a href="https://x.com/LuisDaniel38815"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-
-</div>
-
----
-
-## ðŸ¥ Contenido de los Laboratorios
-- **Esquema_de_red_Hospitalaria.pkt**: TopologÃ­a redundante con segmentaciÃ³n por VLANs para Ã¡reas mÃ©dicas y administrativas.
-- **Conexiones_en_torno_al_inventario.pkt**: Arquitectura de interconexiÃ³n de servidores de inventario y bases de datos.
-- **DocumentaciÃ³n TÃ©cnica**: Manuales de infraestructura crÃ­tica y esquemas de direccionamiento IP.
+### 2. `networking-avanzado-intec/`
+Prácticas avanzadas de redes y conmutación (INTEC):
+- **`Lab 1.spklab`** — Laboratorio de topología y configuración.
+- **`Practica individual - semana 7 (Luis Mendez 1106120).zip`** — Ejercicios de configuración y análisis de red.
+- **`Practica individual - semana 8 (Luis Mendez 1106120).zip`** — Ejercicios avanzados de routing/switching y validación.
 
 ---
 
-## ðŸ› ï¸ Herramientas de Apertura
-* **Cisco Packet Tracer v8.x+**
-
----
-
-## ðŸ“„ Licencia
-Licencia **MIT**.
+*Portafolio técnico de [Luis Daniel Méndez Sosa](https://linkedin.com/in/ldmsboy) · Ingeniero en Ciberseguridad (INTEC) & Técnico en Sistemas de Telecomunicaciones.*
